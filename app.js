@@ -181,7 +181,7 @@
       const kort = el("div", "inbjudan");
       kort.append(
         el("div", "stor-ikon", data.ikon || "💌"),
-        el("div", "etikett", `Inbjudan · ${dag} december`),
+        el("div", "etikett", "Inbjudan"),
         el("h2", null, data.rubrik || "Inbjudan"),
       );
       if (data.text) kort.append(el("p", null, data.text));
