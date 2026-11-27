@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#5c0f14">
+  <title>Julkalender</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sno" aria-hidden="true"></canvas>
+
+  <header>
+    <h1 id="titel">Julkalender</h1>
+    <p id="undertitel"></p>
+    <p id="status" class="status"></p>
+  </header>
+
+  <main>
+    <div id="kalender" class="kalender"></div>
+  </main>
+
+  <footer>
+    <p>Tryck på dagens lucka för att öppna den. Öppnade luckor stannar öppna.</p>
+  </footer>
+
+  <div id="meddelande" class="meddelande" role="status" aria-live="polite"></div>
+
+  <dialog id="visning" class="visning">
+    <button class="stang" id="stang" aria-label="Stäng">✕</button>
+    <div id="visning-innehall"></div>
+  </dialog>
+
+  <script src="luckor.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
