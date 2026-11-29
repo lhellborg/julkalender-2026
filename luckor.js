@@ -31,10 +31,13 @@ const KALENDER = {
 const LUCKOR = {
   1: { typ: "bild", bild: "bilder/01.jpg", rubrik: "", text: "" },
   2: {
-    typ: "bild",
+    typ: "inbjudan",
     bild: "bilder/02.jpg",
-    rubrik: "Nu börjar nedräkningen!",
-    text: "En lucka om dagen fram till julafton. Varje lucka har en bild, och vissa har också en inbjudan till något vi gör tillsammans – när det passar er, hela året!",
+    ikon: "🌊",
+    rubrik: "En dag vid havet",
+    text: "En present från mig: vi åker till havet tillsammans, tar en promenad längs stranden och äter något gott.",
+    nar: "När det passar er",
+    var: "",
   },
   3: { typ: "bild", bild: "bilder/03.jpg", rubrik: "", text: "" },
   4: {
@@ -138,9 +141,12 @@ const LUCKOR = {
   },
   23: { typ: "bild", bild: "bilder/23.jpg", rubrik: "", text: "" },
   24: {
-    typ: "bild",
+    typ: "inbjudan",
     bild: "bilder/24.jpg",
-    rubrik: "God jul!",
-    text: "Tack för allt ni gör för oss. Vi älskar er! ❤️",
+    ikon: "🎄",
+    rubrik: "Familjemiddag med mys i soffan",
+    text: "God jul! Min present är en kväll med god mat och gott om tid för varandra. Tack för allt ni gör. Jag älskar er! ❤️",
+    nar: "När det passar er",
+    var: "",
   },
 };
