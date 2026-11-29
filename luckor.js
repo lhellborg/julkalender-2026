@@ -3,7 +3,7 @@
  *  HÄR ÄNDRAR DU INNEHÅLLET I LUCKORNA
  * ============================================================
  *
- *  Varje lucka är antingen en BILD eller en INBJUDAN.
+ *  Varje lucka är antingen en BILD eller en INBJUDAN (med bild).
  *
  *  BILD:
  *    { typ: "bild", bild: "bilder/01.jpg", rubrik: "...", text: "..." }
@@ -11,7 +11,7 @@
  *       Tips: förminska bilderna till ca 1600 px bredd så laddar de snabbt.
  *
  *  INBJUDAN:
- *    { typ: "inbjudan", ikon: "☕", rubrik: "...", text: "...",
+ *    { typ: "inbjudan", bild: "bilder/02.jpg", ikon: "☕", rubrik: "...", text: "...",
  *      nar: "...", var: "..." }
  *    -> "nar" och "var" kan lämnas tomma ("") om du inte vill visa dem.
  *
@@ -29,98 +29,97 @@ const KALENDER = {
 };
 
 const LUCKOR = {
-  1: {
-    typ: "bild",
-    bild: "bilder/01.jpg",
-    rubrik: "Nu börjar nedräkningen!",
-    text: "En lucka om dagen fram till julafton. Vissa luckor har en bild, andra har en inbjudan till något vi gör tillsammans – när det passar er, hela året!",
-  },
+  1: { typ: "bild", bild: "bilder/01.jpg", rubrik: "", text: "" },
   2: {
+    typ: "bild",
+    bild: "bilder/02.jpg",
+    rubrik: "Nu börjar nedräkningen!",
+    text: "En lucka om dagen fram till julafton. Varje lucka har en bild, och vissa har också en inbjudan till något vi gör tillsammans – när det passar er, hela året!",
+  },
+  3: { typ: "bild", bild: "bilder/03.jpg", rubrik: "", text: "" },
+  4: {
     typ: "inbjudan",
+    bild: "bilder/04.jpg",
     ikon: "🌲",
     rubrik: "Skogspromenad med matsäck",
     text: "Vi tar en promenad i skogen med termos och något gott i ryggsäcken. Ni väljer skog!",
     nar: "När det passar er",
     var: "",
   },
-  3: {
-    typ: "bild",
-    bild: "bilder/03.jpg",
-    rubrik: "Minns ni den här?",
-    text: "",
-  },
-  4: {
+  5: { typ: "bild", bild: "bilder/05.jpg", rubrik: "", text: "" },
+  6: {
     typ: "inbjudan",
+    bild: "bilder/06.jpg",
     ikon: "☕",
     rubrik: "Fika på kafé",
     text: "Jag bjuder på fika på ett mysigt kafé. Ni väljer bakelse!",
     nar: "När det passar er",
     var: "",
   },
-  5: {
-    typ: "bild",
-    bild: "bilder/05.jpg",
-    rubrik: "",
-    text: "",
-  },
-  6: {
+  7: { typ: "bild", bild: "bilder/07.jpg", rubrik: "", text: "" },
+  8: {
     typ: "inbjudan",
+    bild: "bilder/08.jpg",
     ikon: "🥐",
     rubrik: "Baka tillsammans",
     text: "Vi bakar något gott ihop – bullar, en kaka eller pajer. Ni bestämmer vad!",
     nar: "När det passar er",
     var: "",
   },
-  7: { typ: "bild", bild: "bilder/07.jpg", rubrik: "", text: "" },
-  8: {
+  9: { typ: "bild", bild: "bilder/09.jpg", rubrik: "", text: "" },
+  10: {
     typ: "inbjudan",
+    bild: "bilder/10.jpg",
     ikon: "🍽️",
     rubrik: "Middag hos mig",
     text: "Ni är bjudna på middag. Jag lagar mat, ni behöver bara komma.",
     nar: "När det passar er",
     var: "",
   },
-  9: { typ: "bild", bild: "bilder/09.jpg", rubrik: "", text: "" },
-  10: {
+  11: { typ: "bild", bild: "bilder/11.jpg", rubrik: "", text: "" },
+  12: {
     typ: "inbjudan",
+    bild: "bilder/12.jpg",
     ikon: "🎲",
     rubrik: "Spelkväll",
     text: "Vi spelar sällskapsspel och äter godis. Förlorarna diskar!",
     nar: "När det passar er",
     var: "",
   },
-  11: { typ: "bild", bild: "bilder/11.jpg", rubrik: "", text: "" },
-  12: { typ: "bild", bild: "bilder/12.jpg", rubrik: "", text: "" },
-  13: {
+  13: { typ: "bild", bild: "bilder/13.jpg", rubrik: "", text: "" },
+  14: {
     typ: "inbjudan",
+    bild: "bilder/14.jpg",
     ikon: "🎶",
     rubrik: "Konsert eller teater",
     text: "Vi går på en konsert eller en föreställning tillsammans. Jag fixar biljetterna.",
     nar: "När det passar er",
     var: "",
   },
-  14: { typ: "bild", bild: "bilder/14.jpg", rubrik: "", text: "" },
-  15: {
+  15: { typ: "bild", bild: "bilder/15.jpg", rubrik: "", text: "" },
+  16: {
     typ: "inbjudan",
+    bild: "bilder/16.jpg",
     ikon: "🚗",
     rubrik: "Dagsutflykt",
     text: "Vi åker på en utflykt till ett ställe ni länge velat besöka.",
     nar: "När det passar er",
     var: "",
   },
-  16: { typ: "bild", bild: "bilder/16.jpg", rubrik: "", text: "" },
-  17: {
+  17: { typ: "bild", bild: "bilder/17.jpg", rubrik: "", text: "" },
+  18: {
     typ: "inbjudan",
+    bild: "bilder/18.jpg",
     ikon: "🎬",
     rubrik: "Bio",
     text: "Vi går på bio och delar på en stor popcorn.",
     nar: "När det passar er",
     var: "",
   },
-  18: { typ: "bild", bild: "bilder/18.jpg", rubrik: "", text: "" },
   19: { typ: "bild", bild: "bilder/19.jpg", rubrik: "", text: "" },
   20: {
     typ: "inbjudan",
+    bild: "bilder/20.jpg",
     ikon: "🖼️",
     rubrik: "Museum",
     text: "Vi besöker ett museum eller en utställning ni är nyfikna på, och fikar efteråt.",
@@ -128,15 +127,16 @@ const LUCKOR = {
     var: "",
   },
   21: { typ: "bild", bild: "bilder/21.jpg", rubrik: "", text: "" },
-  22: { typ: "bild", bild: "bilder/22.jpg", rubrik: "", text: "" },
-  23: {
+  22: {
     typ: "inbjudan",
+    bild: "bilder/22.jpg",
     ikon: "🧖",
     rubrik: "Spa- eller baddag",
     text: "En dag med bad, bastu och avkoppling – bara vi.",
     nar: "När det passar er",
     var: "",
   },
+  23: { typ: "bild", bild: "bilder/23.jpg", rubrik: "", text: "" },
   24: {
     typ: "bild",
     bild: "bilder/24.jpg",

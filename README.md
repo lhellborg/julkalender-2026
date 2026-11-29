@@ -4,11 +4,11 @@ En digital julkalender med 24 luckor. Varje dag i december kan en ny lucka öppn
 
 ## Ändra innehållet
 
-Allt innehåll finns i **`luckor.js`**. Varje lucka är antingen en **bild** eller en **inbjudan**. Instruktioner står överst i filen.
+Allt innehåll finns i **`luckor.js`**. Varje lucka har en bild, och vissa har dessutom en **inbjudan**. Instruktioner står överst i filen.
 
 ## Lägga in bilder
 
-1. Lägg bilderna i mappen `bilder/`, med namn som `01.jpg`, `03.jpg` och så vidare (samma namn som i `luckor.js`).
+1. Lägg bilderna i mappen `bilder/`, med namn som `01.jpg`, `02.jpg` och så vidare (exakt samma namn som i `luckor.js`, även stora och små bokstäver).
 2. Förminska gärna bilderna till ungefär 1600 px bredd så att de laddar snabbt.
 3. Om en bild saknas visas en platshållare istället.
 

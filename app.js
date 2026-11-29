@@ -87,13 +87,15 @@
     const data = LUCKOR[dag];
     const bakom = el("div", "bakom");
     if (!data) return bakom;
-    if (data.typ === "bild") {
+    if (data.bild) {
       const img = new Image();
       img.alt = "";
       img.loading = "lazy";
       img.src = data.bild;
       img.onerror = () => img.replaceWith(el("span", "platshallare", "📷"));
       bakom.append(img);
+      // Liten symbol så att man ser vilka luckor som har en inbjudan
+      if (data.typ === "inbjudan") bakom.append(el("span", "marke", data.ikon || "💌"));
     } else {
       bakom.append(el("span", "ikon", data.ikon || "💌"));
     }
@@ -190,6 +192,13 @@
         if (data.nar) det.append(el("div", null, `🗓️  ${data.nar}`));
         if (data.var) det.append(el("div", null, `📍  ${data.var}`));
         kort.append(det);
+      }
+      if (data.bild) {
+        const img = new Image();
+        img.alt = `Bild för lucka ${dag}`;
+        img.src = data.bild;
+        img.onerror = () => img.remove();
+        innehall.append(img);
       }
       innehall.append(kort);
     }
